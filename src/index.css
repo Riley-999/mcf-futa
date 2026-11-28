@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+/* Design tokens. Use these instead of raw hex values in components. */
+@theme {
+  --color-paper: #faf7f2;
+  --color-ink: #1b1b1f;
+  --color-ink-soft: #5a5a62;
+  --color-rule: #e3ddd2;
+  --color-brand-red: #c62828;
+  --color-brand-red-dark: #a81f1f;
+  --color-brand-red-light: #ff8a80;
+  --color-brand-navy: #1a237e;
+  --color-brand-navy-deep: #0d1457;
+
+  --font-serif: 'EB Garamond', Georgia, serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+
+  --radius-sm: 2px;
+  --radius-md: 4px;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--font-sans);
+    background: var(--color-paper);
+    color: var(--color-ink);
+    overflow-x: hidden;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brand-red);
+    outline-offset: 3px;
+  }
+}
