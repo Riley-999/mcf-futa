@@ -1,15 +1,13 @@
 import PageWrapper from '../components/layout/PageWrapper'
-import PageBanner from '../components/ui/PageBanner'
 
-// TODO: build this page. See DESIGN.md before starting.
 import { exco } from '../data/exco'
 
 export default function Leadership() {
   const [president, ...others] = exco
 
   return (
-    <div className="bg-paper text-ink">
-      <section className="bg-brand-navy-deep text-white">
+    <PageWrapper>
+      <section className="bg-brand-navy-deep pt-16 text-white">
         <div className="mx-auto flex max-w-5xl flex-col items-center gap-8 px-6 py-12 md:flex-row md:gap-12 md:py-16">
           <img
             src={president.photo}
@@ -48,6 +46,6 @@ export default function Leadership() {
           ))}
         </ul>
       </section>
-    </div>
+    </PageWrapper>
   )
 }
